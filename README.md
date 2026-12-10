@@ -1,6 +1,6 @@
-# Postales para pintar
+# Para Can · postales del NOA
 
-Una página estática en español para colorear postales argentinas por números. No necesita cuenta, servidor ni dependencias. El avance de cada postal se guarda en el navegador de quien la está usando.
+Una página estática en español para colorear postales del NOA por números. No necesita cuenta, servidor ni dependencias. El avance de cada postal se guarda en el navegador de quien la está usando.
 
 ## Publicar con GitHub Pages
 
@@ -14,8 +14,8 @@ Cuando GitHub termine la primera publicación, la página estará en:
 
 ## Postales incluidas
 
-- Caminito, La Boca (Buenos Aires)
-- Cataratas del Iguazú (Misiones)
+- Tilcara, Quebrada de Humahuaca (Jujuy)
+- Salinas Grandes (Jujuy)
 - Cerro de los Siete Colores, Purmamarca (Jujuy)
 
 Las ilustraciones están dibujadas en SVG dentro de `index.html`, por eso se adaptan a pantallas grandes y chicas sin cargar imágenes externas.
